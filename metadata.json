@@ -1,0 +1,5 @@
+{
+  "name": "AI Classroom Video Highlights",
+  "description": "An AI-powered application to analyze classroom videos, detect engaging moments, and generate downloadable highlight clips with analytics on student participation.",
+  "requestFramePermissions": []
+}
